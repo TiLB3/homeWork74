@@ -3,4 +3,3 @@ export interface Message {
   message: string;
 };
 
-export type MessageWithoutTime = Omit<Message, "datetime">;
